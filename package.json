@@ -1,0 +1,26 @@
+{
+  "name": "@theoremts/contracts-bignumber",
+  "version": "0.1.0",
+  "description": "Theorem contracts for bignumber.js — formal verification for arbitrary-precision arithmetic",
+  "license": "MIT",
+  "main": "./index.contracts.ts",
+  "files": [
+    "index.contracts.ts"
+  ],
+  "keywords": [
+    "theorem",
+    "theoremts",
+    "contracts",
+    "bignumber.js",
+    "formal-verification",
+    "arbitrary-precision"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theoremts/contracts-bignumber"
+  },
+  "peerDependencies": {
+    "theoremts": ">=0.1.0",
+    "bignumber.js": ">=9.0.0"
+  }
+}
